@@ -1,0 +1,16 @@
+# ==========================================
+# 第一块：项目身份证（[project]）
+# ==========================================
+[project]
+name = "my-fastapi-project"          # 项目名字，随便起
+version = "0.1.0"                    # 版本号
+dependencies = [                     # 你的项目依赖哪些第三方库
+    "fastapi>=0.100.0",
+    "uvicorn[standard]",             # 服务器（虽然 fastapi dev 内置了，但建议写上）
+]
+
+# ==========================================
+# 第二块：你心心念念的 FastAPI 导航坐标（[tool.fastapi]）
+# ==========================================
+[tool.fastapi]
+entrypoint = "backend.main:application"   # 就是咱们刚确认的那一行！

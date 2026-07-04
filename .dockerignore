@@ -1,0 +1,16 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.env
+books.db
+.git
+.gitignore
+.dockerignore
+Dockerfile
+*.md
+alembic/versions/__pycache__
+data/

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.venv/
+
+# 数据库文件（本地测试数据，不要上传）
+books.db
+*.db
+
+# 环境变量（包含秘钥！）
+.env
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+
+# Alembic 迁移历史（可以保留，但本地版本不需要）
+# 如果你想把迁移脚本也上传，可以把下面这行注释掉
+# alembic/versions/__pycache__/
+
+# 测试缓存
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker（本地构建产物）
+data/
